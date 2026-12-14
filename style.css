@@ -228,6 +228,14 @@ h2 {
   padding: clamp(28px, 5vh, 52px) 0 clamp(44px, 7vh, 76px);
 }
 
+@media (min-width: 768px) {
+  .reporting-section {
+    min-height: 100vh;
+    justify-content: center;
+    padding: clamp(56px, 8vh, 112px) 0 clamp(56px, 8vh, 108px);
+  }
+}
+
 .reporting-panel {
   padding: clamp(32px, 4vw, 48px) clamp(30px, 4.4vw, 52px);
   border-radius: 28px;
